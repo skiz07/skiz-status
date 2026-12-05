@@ -4,17 +4,17 @@
     "url": "https://skizstore.co.il/health",
     "icon": "https://icons.duckduckgo.com/ip3/skizstore.co.il.ico",
     "slug": "skiz-store",
-    "status": "down",
-    "uptime": "97.04%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.92%",
-    "uptimeMonth": "99.92%",
-    "uptimeYear": "97.04%",
-    "time": 1409,
-    "timeDay": 402,
-    "timeWeek": 3344,
-    "timeMonth": 1862,
-    "timeYear": 1409,
+    "status": "up",
+    "uptime": "97.03%",
+    "uptimeDay": "99.67%",
+    "uptimeWeek": "99.87%",
+    "uptimeMonth": "99.91%",
+    "uptimeYear": "97.03%",
+    "time": 1400,
+    "timeDay": 439,
+    "timeWeek": 3157,
+    "timeMonth": 1840,
+    "timeYear": 1400,
     "dailyMinutesDown": {
       "2026-10-16": 692,
       "2026-10-15": 51,
@@ -27,7 +27,8 @@
       "2026-11-16": 5,
       "2026-11-18": 9,
       "2026-11-21": 5,
-      "2026-12-03": 8
+      "2026-12-03": 8,
+      "2026-12-05": 5
     }
   }
 ]
